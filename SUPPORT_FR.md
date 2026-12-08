@@ -22,11 +22,8 @@ Dossier « Musique » ; si vous pointez sur le titre, le chemin complet appara
 
 ## Questions fréquentes
 
-**Pourquoi les types de médias s’appellent-ils « jusqu’à 10 min » ou « 30–60 min » ?**
-Lors du scan d’un dossier, l’app ne sait pas si un fichier est une chanson, un livre audio
-ou un podcast — aucun dossier ne le dit. C’est pourquoi elle classe l’audio et la vidéo
-par durée. Avec un XML ou une bibliothèque sCollect, les vrais types sont là : Musique,
-Livre audio, Long métrage, etc.
+**Comment l’app sait-elle si un fichier est de la musique ou un livre audio ?**
+Un dossier ne le dit pas. C’est pourquoi l’app classe lors du scan selon ce que chaque fichier révèle de lui-même : le type de média, le genre et l’identifiant de podcast séparent musique, livres audio et podcasts ; pour les vidéos, le type de média, les informations de série et les données de caméra distinguent longs métrages, séries, clips vidéo, films de caméra et vidéos personnelles. Avec un XML ou une bibliothèque sCollect, les vrais types sont là : Musique, Livre audio, Long métrage, etc.
 
 **L’app demande un dossier que j’ai déjà choisi.**
 macOS n’autorise une app à accéder qu’aux dossiers que vous lui donnez expressément. Si

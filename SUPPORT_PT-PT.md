@@ -21,11 +21,8 @@ ao apontar para o título, aparece o caminho completo.
 
 ## Perguntas frequentes
 
-**Porque é que os tipos de multimédia se chamam «até 10 min» ou «30–60 min»?**
-Ao analisar uma pasta, a aplicação não sabe se um ficheiro é uma canção, um audiolivro ou um
-podcast — isso não está escrito em pasta nenhuma. Por isso divide o áudio e o vídeo pela
-duração. Com um XML ou uma biblioteca do sCollect surgem os tipos reais, ou seja, Música,
-Audiolivro, Longa-metragem e assim por diante.
+**Como é que a aplicação sabe se um ficheiro é música ou um audiolivro?**
+Uma pasta não o diz. Por isso, ao analisar, a aplicação classifica pelo que cada ficheiro revela sobre si próprio: o tipo de multimédia, o género e a marca de podcast separam música, audiolivros e podcasts; nos vídeos, o tipo de multimédia, as informações de série e os dados da câmara distinguem longas-metragens, séries, videoclipes, vídeos de câmara e vídeos caseiros. Com um XML ou uma biblioteca do sCollect surgem os tipos reais, ou seja, Música, Audiolivro, Longa-metragem e assim por diante.
 
 **A aplicação pede uma pasta que já escolhi antes.**
 O macOS só permite que uma aplicação aceda às pastas que lhe entrega expressamente. Se os

@@ -21,11 +21,8 @@ the title and the full path appears.
 
 ## Frequently asked questions
 
-**Why are the media types called “up to 10 min” or “30–60 min”?**
-When scanning a folder, the app doesn’t know whether a file is a song, an audiobook or a
-podcast — no folder says so. That is why it sorts audio and video by duration. With an
-XML or an sCollect library the real types are there: Music, Audiobook, Feature Film and
-so on.
+**How does the app know whether a file is music or an audiobook?**
+A folder doesn’t say. That is why the app sorts by what each file reveals about itself when scanning: media kind, genre and podcast tag separate music, audiobooks and podcasts; for videos, media kind, series details and camera data tell feature films, series, music videos, camera footage and home videos apart. With an XML or an sCollect library the real types are there: Music, Audiobook, Feature Film and so on.
 
 **The app asks for a folder I have already chosen.**
 macOS only allows an app to access folders you expressly give it. If the files of an XML

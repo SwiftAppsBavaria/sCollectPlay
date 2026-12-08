@@ -25,11 +25,8 @@ auf den Titel, erscheint der vollständige Pfad.
 
 ## Häufige Fragen
 
-**Warum heißen die Medientypen „bis 10 Min.“ oder „30–60 Min.“?**
-Beim Ordner-Scan weiß die App nicht, ob eine Datei ein Song, ein Hörbuch oder ein Podcast
-ist — das steht in keinem Ordner. Sie teilt Audio und Video deshalb nach der Spieldauer ein.
-Bei einer XML oder einer sCollect-Mediathek stehen die echten Typen da, also Musik, Hörbuch,
-Spielfilm und so weiter.
+**Woher weiß die App, ob eine Datei Musik oder ein Hörbuch ist?**
+Ein Ordner sagt das nicht. Die App ordnet beim Scannen deshalb nach dem, was die Datei über sich verrät: Medienart, Genre und Podcast-Kennung trennen Musik, Hörbücher und Podcasts; bei Videos unterscheiden Medienart, Serienangaben und Kameradaten Spielfilme, Serien, Musikvideos, Kamerafilme und Heimvideos. Bei einer XML oder einer sCollect-Mediathek stehen die echten Typen da, also Musik, Hörbuch, Spielfilm und so weiter.
 
 **Die App fragt nach einem Ordner, den ich schon einmal gewählt habe.**
 macOS erlaubt einer App nur den Zugriff auf Ordner, die du ihr ausdrücklich gibst. Liegen

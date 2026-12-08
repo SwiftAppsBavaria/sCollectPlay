@@ -25,11 +25,8 @@ Depois disso, a barra de título da janela mostra o que está carregado, por exe
 
 ## Perguntas frequentes
 
-**Por que os tipos de mídia se chamam “até 10 min” ou “30–60 min”?**
-Ao escanear uma pasta, o app não sabe se um arquivo é uma música, um audiolivro ou um
-podcast — isso não está escrito em pasta nenhuma. Por isso ele divide áudio e vídeo pela
-duração. Com um XML ou uma biblioteca do sCollect aparecem os tipos reais, ou seja, Música,
-Audiolivro, Longa-metragem e assim por diante.
+**Como o app sabe se um arquivo é música ou um audiolivro?**
+Uma pasta não diz isso. Por isso, ao escanear, o app classifica pelo que cada arquivo revela sobre si mesmo: tipo de mídia, gênero e marcação de podcast separam música, audiolivros e podcasts; nos vídeos, tipo de mídia, informações de série e dados de câmera distinguem longas-metragens, séries, videoclipes, vídeos de câmera e vídeos caseiros. Com um XML ou uma biblioteca do sCollect aparecem os tipos reais, ou seja, Música, Audiolivro, Longa-metragem e assim por diante.
 
 **O app pede uma pasta que eu já escolhi antes.**
 O macOS só permite que um app acesse as pastas que você entrega a ele expressamente. Se os

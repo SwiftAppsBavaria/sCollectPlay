@@ -25,11 +25,8 @@ Carpeta «Música»; si señalas el título, aparece la ruta completa.
 
 ## Preguntas frecuentes
 
-**¿Por qué los tipos de medio se llaman «hasta 10 min» o «30–60 min»?**
-Al escanear una carpeta, la app no sabe si un archivo es una canción, un audiolibro o un
-podcast: no lo dice ninguna carpeta. Por eso clasifica el audio y el vídeo por duración.
-En un XML o una biblioteca de sCollect aparecen los tipos reales: Música, Audiolibro,
-Largometraje, etc.
+**¿Cómo sabe la app si un archivo es música o un audiolibro?**
+Una carpeta no lo dice. Por eso la app clasifica al escanear según lo que cada archivo revela de sí mismo: el tipo de medio, el género y la marca de podcast separan música, audiolibros y podcasts; en los vídeos, el tipo de medio, la información de serie y los datos de cámara distinguen largometrajes, series, videoclips, vídeos de cámara y vídeos caseros. En un XML o una biblioteca de sCollect aparecen los tipos reales: Música, Audiolibro, Largometraje, etc.
 
 **La app me pide una carpeta que ya elegí una vez.**
 macOS solo permite a una app acceder a las carpetas que le das expresamente. Si los

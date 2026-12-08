@@ -25,11 +25,8 @@ La barra del titolo della finestra indica poi che cosa è caricato, per esempio 
 
 ## Domande frequenti
 
-**Perché i tipi di media si chiamano «fino a 10 min» o «30–60 min»?**
-Durante la scansione di una cartella l’app non sa se un file è una canzone, un audiolibro o
-un podcast — non c’è scritto in nessuna cartella. Per questo suddivide audio e video secondo
-la durata. Con un XML o una libreria sCollect compaiono i tipi veri, cioè Musica,
-Audiolibro, Lungometraggio e così via.
+**Come fa l’app a sapere se un file è musica o un audiolibro?**
+Una cartella non lo dice. Per questo durante la scansione l’app suddivide in base a ciò che ogni file rivela di sé: tipo di media, genere e contrassegno podcast separano musica, audiolibri e podcast; per i video, tipo di media, informazioni sulla serie e dati della videocamera distinguono lungometraggi, serie, video musicali, filmati della videocamera e video personali. Con un XML o una libreria sCollect compaiono i tipi veri, cioè Musica, Audiolibro, Lungometraggio e così via.
 
 **L’app chiede una cartella che ho già scelto una volta.**
 macOS consente a un’app di accedere solo alle cartelle che le dai espressamente. Se i file

@@ -100,4 +100,4 @@ verso terzi e non ci sono account.
 
 ## Contatto
 
-Andreas Heiligtag · SwiftAppsBavaria@gmx.net
+Andreas Heiligtag · support@swiftappsbavaria.com

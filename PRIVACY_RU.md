@@ -96,4 +96,4 @@ sCollect это не затрагивает.
 
 ## Контакт
 
-Andreas Heiligtag · SwiftAppsBavaria@gmx.net
+Andreas Heiligtag · support@swiftappsbavaria.com

@@ -94,4 +94,4 @@ parties and no accounts.
 
 ## Contact
 
-Andreas Heiligtag · SwiftAppsBavaria@gmx.net
+Andreas Heiligtag · support@swiftappsbavaria.com

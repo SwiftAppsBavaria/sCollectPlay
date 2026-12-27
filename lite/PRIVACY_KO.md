@@ -94,4 +94,4 @@ Windows에서는 구입(sCollectPlay), 다운로드, 업데이트가 Microsoft S
 
 ## 연락처
 
-Andreas Heiligtag · SwiftAppsBavaria@gmx.net
+Andreas Heiligtag · support@swiftappsbavaria.com

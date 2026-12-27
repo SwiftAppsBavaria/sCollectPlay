@@ -84,4 +84,4 @@ sCollectPlay Lite 是免费的，并会提及完整版。
 
 ## 联系方式
 
-Andreas Heiligtag · SwiftAppsBavaria@gmx.net
+Andreas Heiligtag · support@swiftappsbavaria.com

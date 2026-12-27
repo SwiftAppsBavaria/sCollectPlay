@@ -69,4 +69,4 @@ sCollectPlayにはさらに、カラムブラウザ、表示する列の選択�
 
 ## 連絡先
 
-SwiftAppsBavaria · SwiftAppsBavaria@gmx.net
+SwiftAppsBavaria · support@swiftappsbavaria.com

@@ -66,4 +66,4 @@ sCollectPlay에는 열 브라우저, 표시할 열 선택, 직접 만든 재생�
 
 ## 연락처
 
-SwiftAppsBavaria · SwiftAppsBavaria@gmx.net
+SwiftAppsBavaria · support@swiftappsbavaria.com

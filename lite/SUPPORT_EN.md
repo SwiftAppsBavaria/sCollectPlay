@@ -67,4 +67,4 @@ app asks beforehand whether to delete for good — that cannot be undone.
 
 ## Contact
 
-SwiftAppsBavaria · SwiftAppsBavaria@gmx.net
+SwiftAppsBavaria · support@swiftappsbavaria.com

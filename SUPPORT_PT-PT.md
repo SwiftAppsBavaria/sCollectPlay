@@ -63,4 +63,4 @@ pergunta antes se deve apagar definitivamente — isso não pode ser desfeito.
 
 ## Contacto
 
-SwiftAppsBavaria · SwiftAppsBavaria@gmx.net
+SwiftAppsBavaria · support@swiftappsbavaria.com

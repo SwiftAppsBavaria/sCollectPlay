@@ -59,4 +59,4 @@ sCollectPlay 另外提供列浏览器、选择显示哪些列、自建播放列�
 
 ## 联系方式
 
-SwiftAppsBavaria · SwiftAppsBavaria@gmx.net
+SwiftAppsBavaria · support@swiftappsbavaria.com

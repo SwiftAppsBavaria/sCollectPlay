@@ -67,4 +67,4 @@ sCollectPlay дополнительно предлагает обозреват�
 
 ## Контакт
 
-SwiftAppsBavaria · SwiftAppsBavaria@gmx.net
+SwiftAppsBavaria · support@swiftappsbavaria.com

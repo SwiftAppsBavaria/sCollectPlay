@@ -95,4 +95,4 @@ Microsoftのプライバシーに関する声明が適用されます。sCollect
 
 ## 連絡先
 
-Andreas Heiligtag · SwiftAppsBavaria@gmx.net
+Andreas Heiligtag · support@swiftappsbavaria.com

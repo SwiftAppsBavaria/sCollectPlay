@@ -70,4 +70,4 @@ corbeille, l’app demande d’abord s’il faut supprimer définitivement — c
 
 ## Contact
 
-SwiftAppsBavaria · SwiftAppsBavaria@gmx.net
+SwiftAppsBavaria · support@swiftappsbavaria.com

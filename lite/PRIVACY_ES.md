@@ -98,4 +98,4 @@ cuentas.
 
 ## Contacto
 
-Andreas Heiligtag · SwiftAppsBavaria@gmx.net
+Andreas Heiligtag · support@swiftappsbavaria.com

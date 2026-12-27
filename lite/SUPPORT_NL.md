@@ -70,4 +70,4 @@ app vooraf of het definitief moet worden verwijderd – dat kan niet ongedaan wo
 
 ## Contact
 
-SwiftAppsBavaria · SwiftAppsBavaria@gmx.net
+SwiftAppsBavaria · support@swiftappsbavaria.com

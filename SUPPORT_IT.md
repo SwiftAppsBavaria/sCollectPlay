@@ -62,4 +62,4 @@ chiede prima se eliminare definitivamente — questo non si può annullare.
 
 ## Contatto
 
-SwiftAppsBavaria · SwiftAppsBavaria@gmx.net
+SwiftAppsBavaria · support@swiftappsbavaria.com

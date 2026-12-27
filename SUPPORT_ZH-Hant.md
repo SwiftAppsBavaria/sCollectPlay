@@ -55,4 +55,4 @@ sCollectPlay 另外提供直欄瀏覽器、選擇顯示哪些欄位、自建播�
 
 ## 聯絡方式
 
-SwiftAppsBavaria · SwiftAppsBavaria@gmx.net
+SwiftAppsBavaria · support@swiftappsbavaria.com

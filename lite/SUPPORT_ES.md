@@ -68,4 +68,4 @@ pregunta antes si se debe borrar definitivamente; eso no se puede deshacer.
 
 ## Contacto
 
-SwiftAppsBavaria · SwiftAppsBavaria@gmx.net
+SwiftAppsBavaria · support@swiftappsbavaria.com

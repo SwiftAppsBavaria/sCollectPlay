@@ -68,4 +68,4 @@ fragt die App vorher, ob endgültig gelöscht werden soll — das lässt sich ni
 
 ## Kontakt
 
-SwiftAppsBavaria · SwiftAppsBavaria@gmx.net
+SwiftAppsBavaria · support@swiftappsbavaria.com

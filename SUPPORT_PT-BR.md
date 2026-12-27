@@ -62,4 +62,4 @@ antes se deve apagar definitivamente — isso não pode ser desfeito.
 
 ## Contato
 
-SwiftAppsBavaria · SwiftAppsBavaria@gmx.net
+SwiftAppsBavaria · support@swiftappsbavaria.com
